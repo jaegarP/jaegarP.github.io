@@ -620,7 +620,7 @@ window.SITE = {
     {
       title: "B.Sc. (Ed) Mathematics — Second Class Upper (2:1)",
       org: "University of Lagos (UNILAG), Akoka",
-      period: "2018 – 2023",
+      period: "2017 – 2023",
       note: "Statistical modelling, calculus, linear algebra, probability. NLNG Undergraduate Scholarship awardee (2019).",
     },
     {
